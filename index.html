@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Booking Café</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="love-bg" id="loveBg"></div>
+
+<h1>☕ Booking Café Online</h1>
+
+<div class="container">
+
+<!-- LOGIN -->
+<div class="card">
+<h3>Login</h3>
+<select id="role">
+  <option value="customer">Customer</option>
+  <option value="admin">Admin</option>
+</select>
+<input type="text" id="username" placeholder="Nama">
+<button onclick="login()">Masuk</button>
+</div>
+
+<!-- CUSTOMER -->
+<div class="card hidden" id="customer">
+<h3>Booking Meja</h3>
+<input type="date" id="tanggal">
+<input type="time" id="jam">
+<input type="number" id="orang" placeholder="Jumlah Orang">
+<button onclick="buatBooking()">Booking</button>
+
+<h4>Status Booking</h4>
+<div class="list-wrapper">
+  <ul id="customerList"></ul>
+</div>
+</div>
+
+<!-- ADMIN -->
+<div class="card hidden" id="admin">
+<h3>Data Booking</h3>
+<div class="list-wrapper">
+  <ul id="adminList"></ul>
+</div>
+</div>
+
+</div>
+
+<footer>by @ranifetialma 🤍</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
